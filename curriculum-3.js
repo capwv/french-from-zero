@@ -1,4 +1,3 @@
-/* French From Zero — curriculum part 3 (A2 core continued) */
 var CURRICULUM = window.CURRICULUM || [];
 window.CURRICULUM = CURRICULUM;
 CURRICULUM.push(

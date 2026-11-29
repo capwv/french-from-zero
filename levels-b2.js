@@ -1,4 +1,3 @@
-/* Level B2: core + skills (French) */
 var CURRICULUM = window.CURRICULUM || [];
 window.CURRICULUM = CURRICULUM;
 CURRICULUM.push(

@@ -1,11 +1,8 @@
-/* French From Zero — engine: levels (A1-C2) x skills, nav, progress, quiz, exercises,
-   listening dialogues (TTS) and speaking shadowing with self-recording (MediaRecorder). */
 (function () {
   'use strict';
 
   var STORAGE_KEY = 'french-zero-progress-v1';
 
-  /* Quiz option shuffle: deterministic per question so answer positions are not predictable. Migrates saved picks once. */
   (function () {
     var POS = /(اختيار|خيار)\S*\s+(الأول|التاني|التالت)|الأولى|التانية|التالتة|الثانية|الثالثة/;
     function hs(s) { var x = 2166136261; for (var i = 0; i < s.length; i++) { x ^= s.charCodeAt(i); x = Math.imul(x, 16777619); } return x >>> 0; }
@@ -53,7 +50,7 @@
           return p;
         }
       }
-    } catch (e) { /* corrupted storage -> start fresh */ }
+    } catch (e) {  }
     return { answers: {}, done: {} };
   }
 
@@ -63,7 +60,6 @@
 
   var progress = loadProgress();
 
-  /* ---------- levels & skills metadata ---------- */
   var LEVELS = [
     { id: 'A1', name: 'مبتدئ',      desc: 'الحروف والنطق، التحيات، الأفعال الأساسية، وأول محادثة عن نفسك' },
     { id: 'A2', name: 'أساسي',      desc: 'الماضي والمستقبل، مواقف يومية، وإيميلات بسيطة' },
@@ -88,7 +84,6 @@
     return { done: d, total: ls.length, pct: ls.length ? Math.round(d / ls.length * 100) : 0 };
   }
 
-  /* ---------- helpers ---------- */
   function esc(s) {
     return String(s)
       .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -120,7 +115,6 @@
     });
   }
 
-  /* ---------- text-to-speech (listening & shadowing) ---------- */
   var canSpeak = typeof window.speechSynthesis !== 'undefined' && typeof window.SpeechSynthesisUtterance !== 'undefined';
   function pickVoice() {
     if (!canSpeak) return null;
@@ -148,7 +142,6 @@
   }
   function stopSpeak() { if (canSpeak) try { window.speechSynthesis.cancel(); } catch (e) {} }
 
-  /* ---------- progress ---------- */
   function totalLessons() { return CURRICULUM.length; }
   function doneCount() {
     var n = 0;
@@ -193,7 +186,6 @@
     document.dispatchEvent(new CustomEvent('iua:progress'));
   }
 
-  /* ---------- nav (grouped by level) ---------- */
   function buildNav() {
     var nav = document.getElementById('nav');
     nav.innerHTML = '';
@@ -248,7 +240,6 @@
     });
   }
 
-  /* ---------- hero level cards ---------- */
   function firstUndone(ls) {
     for (var i = 0; i < ls.length; i++) if (!progress.done[ls[i].id]) return ls[i];
     return ls[0];
@@ -286,7 +277,6 @@
     });
   }
 
-  /* ---------- lesson rendering ---------- */
   function renderBlocks(blocks) {
     var html = '';
     blocks.forEach(function (b) {
@@ -327,13 +317,12 @@
     return html;
   }
 
-  /* ---------- dialogue & speaking interactivity ---------- */
   function wireAudio(host, lesson) {
-    /* single-line speak buttons (dialogue + examples) */
+
     host.querySelectorAll('.speak-btn[data-say]').forEach(function (b) {
       b.addEventListener('click', function () { speak(b.getAttribute('data-say')); });
     });
-    /* play whole dialogue */
+
     var playAll = host.querySelector('.dlg-play-all');
     if (playAll) {
       var playing = false;
@@ -350,7 +339,7 @@
         })();
       });
     }
-    /* speaking shadowing rows */
+
     host.querySelectorAll('.spk-row').forEach(function (row) {
       var en = row.getAttribute('data-en');
       var recBtn = row.querySelector('.spk-rec');
@@ -491,7 +480,6 @@
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
-  /* ---------- quiz ---------- */
   function buildQuiz(lesson) {
     var qsHost = document.getElementById('quiz-qs');
     lesson.quiz.forEach(function (q, qi) {
@@ -565,7 +553,6 @@
     }
   }
 
-  /* ---------- exercises ---------- */
   function buildExercises(lesson) {
     var host = document.getElementById('exs');
     lesson.exercises.forEach(function (ex, i) {
@@ -588,7 +575,6 @@
     });
   }
 
-  /* ---------- reset + menu ---------- */
   document.getElementById('reset-btn').addEventListener('click', function () {
     if (confirm('متأكد إنك عايز تمسح كل تقدمك وتبدأ من الأول؟')) {
       progress = { answers: {}, done: {} };
@@ -607,7 +593,6 @@
   document.getElementById('home-link').onclick = () => { stopSpeak(); showHome(); };
   document.getElementById('start-btn').onclick = () => { openLesson(firstUndone(CURRICULUM).id); };
 
-  /* ---------- hero stats (computed, never hardcoded) ---------- */
   (function fillStats() {
     var q = 0;
     CURRICULUM.forEach(function (l) { q += l.quiz.length; });
@@ -617,7 +602,6 @@
     document.getElementById('stat-challenges').textContent = meta.challenges;
   })();
 
-  /* ---------- expose state for the per-level certificate script ---------- */
   window.IUA_LEVELS_STATE = {
     levels: LEVELS.map(function (lv) { return lv.id; }),
     progress: function (lv) { return levelProgress(lv); },
@@ -625,7 +609,6 @@
     done: doneCount
   };
 
-  /* ---------- level view (one level at a time, skills in order) ---------- */
   function showHome() {
     document.getElementById('lab').hidden = true;
     document.getElementById('lesson').style.display = 'none';
@@ -731,7 +714,6 @@
 
   document.getElementById('level-back').addEventListener('click', function () { exitLevel(); showHome(); });
 
-  /* ---------- boot ---------- */
   buildNav();
   renderLevels();
   refreshProgressUI();

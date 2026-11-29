@@ -1,4 +1,3 @@
-/* Level A2 skills: listening, reading, writing, speaking (French) */
 var CURRICULUM = window.CURRICULUM || [];
 window.CURRICULUM = CURRICULUM;
 CURRICULUM.push(
