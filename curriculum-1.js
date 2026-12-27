@@ -374,7 +374,7 @@ CURRICULUM.push(
    ["vous", "avez", "Vous avez des questions ? = عندكم أسئلة؟"],
    ["ils/elles", "ont", "Ils ont faim. = هم جعانين"]
   ]},
-  { "type": "note", "text": "avoir بيتستخدم في تعبيرات كتير بدل être: avoir faim = جعان (حرفياً عنده جوع)، avoir soif = عطشان، avoir chaud = حيران، avoir froid = بردان، avoir raison = عنده حق، avoir tort = غلطان." },
+  { "type": "note", "text": "avoir بيتستخدم في تعبيرات كتير بدل être: avoir faim = جعان (حرفياً عنده جوع)، avoir soif = عطشان، avoir chaud = حرّان (حاسس بحرّ)، avoir froid = بردان، avoir raison = عنده حق، avoir tort = غلطان." },
   { "type": "h", "text": "aller (يروح) — وفعل المستقبل القريب" },
   { "type": "table", "head": ["الضمير", "aller", "مثال"], "rows": [
    ["je", "vais", "Je vais au Caire. = رايح القاهرة"],
