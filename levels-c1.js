@@ -42,6 +42,162 @@ CURRICULUM.push(
  ]
 },
 {
+ "id": "c1-subjonctif-passe",
+ "level": "C1",
+ "skill": "core",
+ "nav": "subjonctif passé",
+ "title": "Subjonctif passé: que j'aie fait، que je sois parti",
+ "subtitle": "التعبير عن حدث منتهي داخل موقف subjective",
+ "blocks": [
+  { "type": "p", "text": "الـ subjonctif présent بيتكلم عن حاجة حاضرة أو مستقبلية، والـ subjonctif passé عن حاجة انتهت فعلًا لكن الجملة الرئيسية لسه بتعبّر عن موقف: أسف، تعجّب، شرط، أو تنازل. الفرق بينهم مش في الشكل بس، هو في التوقيت." },
+  { "type": "h", "text": "التكوين" },
+  { "type": "list", "items": [
+   "avoir في subjonctif présent + participe passé: que j'aie parlé، que tu aies fini، qu'il ait vendu، que nous ayons choisi، que vous ayez pris، qu'ils aient dit",
+   "être في subjonctif présent + participe passé: que je sois parti(e)، qu'il soit venu، que nous soyons restés",
+   "الأفعال اللي بتاخد être هي نفس أفعال الحركة والانعكاسية، والـ participe بيتطابق مع الفاعل"
+  ]},
+  { "type": "h", "text": "المحفزات" },
+  { "type": "table", "head": ["المحفز", "المعنى", "مثال"], "rows": [
+   ["bien que / quoique", "مع إن", "Bien qu'il ait fini, il reste."],
+   ["avant que", "قبل ما", "Partons avant qu'il ne pleuve."],
+   ["pour que", "عشان", "Je l'ai dit pour que tout le monde ait compris."],
+   ["sans que", "من غير ما", "Il est sorti sans que je l'aie vu."],
+   ["je regrette que", "آسف إن", "Je regrette que tu sois parti si tôt."],
+   ["je suis content que", "أنا مبسوط إن", "Je suis content que tu aies réussi."],
+   ["il est possible que", "ممكن إن", "Il est possible qu'il ait oublié."]
+  ]},
+  { "type": "h", "text": "الفرق عن subjonctif présent" },
+  { "type": "table", "head": ["الجملة", "التوقيت", "المعنى"], "rows": [
+   ["Je suis content que tu viennes.", "حاضر/مستقبل", "مبسوط إنك جاي (أو هتيجي)"],
+   ["Je suis content que tu sois venu.", "ماضي منتهي", "مبسوط إنك جيت"],
+   ["Bien qu'il travaille, il n'avance pas.", "حاضر مستمر", "مع إنه بيشتغل، مش متقدم"],
+   ["Bien qu'il ait travaillé, il n'a pas fini.", "ماضي منتهي", "مع إنه اشتغل، ما خلصش"]
+  ]},
+  { "type": "note", "text": "خد بالك من النفي في المحفزات: `sans que` و`avant que` ممكن ياخدوا `ne` زائدة (ne explétif) من غير ما تكون نفي: `avant qu'il ne parte` = قبل ما يمشي (مش قبل ما ما يمشيش). الـ ne دي أسلوبية وبتبان في الكتابة الرسمية." }
+ ],
+ "quiz": [
+  { "q": "«Je suis content que tu ___ (réussir).»", "options": [{ "text": "réussisses" }, { "text": "aies réussi" }, { "text": "as réussi" }, { "text": "réussiras" }], "answer": 1, "explain": "حدث منتهي داخل موقف → subjonctif passé: aies réussi." },
+  { "q": "«Bien qu'il ___ (finir), il reste travailler.»", "options": [{ "text": "finisse" }, { "text": "ait fini" }, { "text": "a fini" }, { "text": "finira" }], "answer": 1, "explain": "انتهى فعلًا → ait fini." },
+  { "q": "التكوين الصح لـ `partir` (je) في subjonctif passé؟", "options": [{ "text": "que j'aie parti" }, { "text": "que je sois parti" }, { "text": "que je suis parti" }, { "text": "que je partes" }], "answer": 1, "explain": "partir بياخد être: que je sois parti(e)." },
+  { "q": "«Il est sorti sans que je l'___ (voir).»", "options": [{ "text": "aie vu" }, { "text": "voie" }, { "text": "ai vu" }, { "text": "verrai" }], "answer": 0, "explain": "sans que + subjonctif، والحدث منتهٍ: aie vu." },
+  { "q": "الفرق بين «Je regrette qu'il parte» و«Je regrette qu'il soit parti»؟", "options": [{ "text": "مفيش فرق" }, { "text": "الأولى عن مغادرة قادمة، والتانية عن مغادرة حصلت" }, { "text": "التانية غلط" }, { "text": "الأولى للماضي" }], "answer": 1, "explain": "présent = قادم/حاضر، passé = تم فعلاً." },
+  { "q": "أنهي جملة فيها `ne` زائدة (explétif)؟", "options": [{ "text": "Je ne pense pas qu'il vienne." }, { "text": "Partons avant qu'il ne pleuve." }, { "text": "Il ne viendra pas." }, { "text": "Je ne sais pas." }], "answer": 1, "explain": "بعد avant que، الـ ne زائدة أسلوبية مش نفي." }
+ ],
+ "exercises": [
+  { "task": "حوّل الأفعال لـ subjonctif passé.", "hint": "avoir/être في subjonctif présent + participe passé، وخد بالك من التطابق.", "code": "1) Je regrette que tu (ne pas venir). → ne sois pas venu\n2) Bien qu'elle (travailler) toute la journée, elle n'a pas fini. → ait travaillé\n3) Il est possible qu'ils (oublier) le rendez-vous. → aient oublié\n4) Je suis surpris que vous (ne pas entendre) la nouvelle. → n'ayez pas entendu\n5) Nous partirons avant qu'il (arriver). → soit arrivé", "why": "الـ subjonctif passé بيقول إن الحدث تم، مع الحفاظ على موقف الجملة الرئيسية." },
+  { "task": "اختار بين subjonctif présent وsubjonctif passé حسب التوقيت.", "hint": "حصل خلاص؟ passé. لسه هيحصل أو مستمر؟ présent.", "code": "1) Je suis content que tu (être) là demain. → sois\n2) Je suis content que tu (être) là hier. → aies été\n3) Bien qu'il (pleuvoir), nous sortons. → pleuve\n4) Bien qu'il (pleuvoir) toute la nuit, les routes sont praticables. → ait plu\n5) Elle parle avant que je (pouvoir) répondre. → puisse", "why": "الاختيار بينهم هو الفرق بين موقف عن الحاضر وموقف عن الماضي." }
+ ]
+},
+{
+ "id": "c1-discours-indirect",
+ "level": "C1",
+ "skill": "core",
+ "nav": "الكلام المنقول",
+ "title": "Le discours indirect: نقل الكلام في الماضي",
+ "subtitle": "il a dit que…، il m'a demandé si… — وتحويل الأزمنة والضمائر",
+ "blocks": [
+  { "type": "p", "text": "لما تنقل كلام حد في الماضي، تلات حاجات بتتغير في نفس الوقت: الزمن بيرجع خطوة، والضمائر بتتبدل، وظروف الزمان والمكان بتتحرك. لو غيّرت واحدة ونسيت التانية، الجملة بتبان مترجمة حرفيًا." },
+  { "type": "h", "text": "رجوع الزمن" },
+  { "type": "table", "head": ["الكلام الأصلي", "في النقل"], "rows": [
+   ["présent: «Je travaille ici.»", "imparfait: Il a dit qu'il travaillait là."],
+   ["passé composé: «J'ai fini.»", "plus-que-parfait: Il a dit qu'il avait fini."],
+   ["futur: «Je viendrai.»", "conditionnel: Il a dit qu'il viendrait."],
+   ["imparfait: «J'étais malade.»", "imparfait (ما بيتغيرش): Il a dit qu'il était malade."],
+   ["impératif: «Viens !»", "subjonctif/infinitif: Il m'a dit de venir."]
+  ]},
+  { "type": "h", "text": "الضمائر وظروف الزمان والمكان" },
+  { "type": "table", "head": ["الأصلي", "في النقل"], "rows": [
+   ["je / mon", "il, elle / son, sa"],
+   ["aujourd'hui", "ce jour-là"],
+   ["demain", "le lendemain"],
+   ["hier", "la veille"],
+   ["maintenant", "à ce moment-là"],
+   ["ici", "là"],
+   ["ce / cette", "ce … -là"]
+  ]},
+  { "type": "h", "text": "أفعال النقل" },
+  { "type": "ex", "items": [
+   ["dire que", "يقول إن"],
+   ["affirmer / déclarer que", "يؤكد / يعلن"],
+   ["expliquer que", "يشرح إن"],
+   ["ajouter que", "يضيف إن"],
+   ["demander si / demander de", "يسأل إذا / يطلب أن"],
+   ["répondre que", "يرد إن"],
+   ["prévenir que", "يحذّر إن"],
+   ["conseiller de / suggérer de", "ينصح بـ / يقترح"]
+  ]},
+  { "type": "h", "text": "أمثلة كاملة" },
+  { "type": "ex", "items": [
+   ["«Tu viens demain ?» → Il m'a demandé si je venais le lendemain.", "سألني إذا كنت جاي بكره"],
+   ["«Finis ton travail !» → Elle m'a dit de finir mon travail.", "قالتلي أخلص شغلي"],
+   ["«J'ai vu ce film hier.» → Il a expliqué qu'il avait vu ce film la veille.", "شرح إنه شاف الفيلم ده امبارح"],
+   ["«Nous partons ce soir.» → Ils ont annoncé qu'ils partaient ce soir-là.", "أعلنوا إنهم مسافرين بالليل"]
+  ]},
+  { "type": "note", "text": "لو فعل النقل في المضارع، الزمن ما بيرجعش: `Il dit qu'il travaille ici` (مش travaillait). ورجوع الزمن بيحصل لما فعل النقل في الماضي (a dit, a demandé, a expliqué)." }
+ ],
+ "quiz": [
+  { "q": "«Je viendrai» → Il a dit qu'il ___.", "options": [{ "text": "viendra" }, { "text": "viendrait" }, { "text": "vienne" }, { "text": "était venu" }], "answer": 1, "explain": "futur → conditionnel في النقل الماضي." },
+  { "q": "«J'ai fini» → Elle a dit qu'elle ___.", "options": [{ "text": "a fini" }, { "text": "avait fini" }, { "text": "finirait" }, { "text": "finissait" }], "answer": 1, "explain": "passé composé → plus-que-parfait." },
+  { "q": "«Tu viens demain ?» → Il m'a demandé si je venais ___.", "options": [{ "text": "demain" }, { "text": "le lendemain" }, { "text": "hier" }, { "text": "aujourd'hui" }], "answer": 1, "explain": "demain → le lendemain." },
+  { "q": "«Viens !» → Il m'a dit ___.", "options": [{ "text": "de venir" }, { "text": "que je viens" }, { "text": "venir" }, { "text": "que je vienne" }], "answer": 0, "explain": "الأمر بيتحول لـ dire de + مصدر." },
+  { "q": "إمتى الزمن ما بيرجعش؟", "options": [{ "text": "لما فعل النقل في الماضي" }, { "text": "لما فعل النقل في المضارع" }, { "text": "لما الجملة سؤال" }, { "text": "دايمًا بيرجع" }], "answer": 1, "explain": "Il dit que… = الزمن بيفضل زي ما هو." },
+  { "q": "«J'étais malade» → Il a dit qu'il ___.", "options": [{ "text": "avait été malade" }, { "text": "était malade" }, { "text": "serait malade" }, { "text": "soit malade" }], "answer": 1, "explain": "الـ imparfait ما بيتغيرش في النقل." }
+ ],
+ "exercises": [
+  { "task": "حوّل الكلام المباشر لكلام منقول في الماضي.", "hint": "غيّر الزمن، الضمير، وظرف الزمان في نفس الجملة.", "code": "1) «Je suis fatigué aujourd'hui.» → Il a dit qu'il était fatigué ce jour-là.\n2) «Nous partirons la semaine prochaine.» → Ils ont annoncé qu'ils partiraient la semaine suivante.\n3) «Est-ce que tu peux m'aider ?» → Elle m'a demandé si je pouvais l'aider.\n4) «Ne sors pas maintenant.» → Il m'a conseillé de ne pas sortir à ce moment-là.", "why": "التلات تحويلات لازم يحصلوا مع بعض، وإلا الجملة تبقى متناقضة." },
+  { "task": "ارجع الكلام المنقول لكلام مباشر.", "hint": "رجّع الزمن خطوة لقدام، والضمائر لأصحابها.", "code": "1) Il a expliqué qu'il n'avait pas pu venir la veille.\n→ «Je n'ai pas pu venir hier.»\n2) Elle m'a demandé si j'allais bien.\n→ «Est-ce que tu vas bien ?»\n3) Ils ont dit qu'ils finiraient le travail le lendemain.\n→ «Nous finirons le travail demain.»", "why": "العكس بيثبت إن التحويل مش شكلي، وإن كل علامة زمنية ليها مقابل." }
+ ]
+},
+{
+ "id": "c1-hypotheses",
+ "level": "C1",
+ "skill": "core",
+ "nav": "الافتراض المتقدم",
+ "title": "الافتراض المتقدم: si mixte، au cas où، à condition que",
+ "subtitle": "بدائل si، والشرط المختلط، والافتراض المحتمل",
+ "blocks": [
+  { "type": "p", "text": "في C1 بتخرج عن التركيبات التلاتة الأساسية: بتخلط الأزمنة لما الشرط في الماضي والنتيجة في الحاضر، وبتستخدم بدائل لـ si بمعاني أدق (au cas où، à condition que، pourvu que، à moins que)، وكل واحد بمزاج مختلف." },
+  { "type": "h", "text": "الشرط المختلط" },
+  { "type": "table", "head": ["التركيب", "المعنى", "مثال"], "rows": [
+   ["si + plus-que-parfait → conditionnel présent", "شرط ماضٍ، نتيجة حاضرة", "Si j'avais étudié, je serais médecin aujourd'hui."],
+   ["si + imparfait → conditionnel passé", "شرط حاضر، نتيجة ماضية", "Si j'étais plus patient, j'aurais attendu."],
+   ["si + présent → impératif", "شرط واقعي مع أمر", "Si tu as le temps, appelle-moi."]
+  ]},
+  { "type": "h", "text": "بدائل si" },
+  { "type": "table", "head": ["البديل", "المعنى", "المزاج"], "rows": [
+   ["au cas où", "في حال", "+ conditionnel"],
+   ["à condition que", "بشرط أن", "+ subjonctif"],
+   ["pourvu que", "بشرط أن / يا ريت", "+ subjonctif"],
+   ["à moins que", "إلا إذا", "+ subjonctif (وممكن ne زائدة)"],
+   ["en cas de + اسم", "في حال حدوث", "+ اسم"],
+   ["sinon", "وإلا", "+ جملة عادية"],
+   ["sauf si", "إلا إذا", "+ indicatif"]
+  ]},
+  { "type": "h", "text": "أمثلة" },
+  { "type": "ex", "items": [
+   ["Au cas où il pleuvrait, prends un parapluie.", "في حال شتت، خد شمسية"],
+   ["Je viendrai à condition que tu sois là.", "هيجي بشرط إنك تكون موجود"],
+   ["Pourvu qu'il fasse beau demain !", "يا ريت الجو يبقى حلو بكره"],
+   ["À moins qu'il ne change d'avis, nous partons.", "إلا إذا غيّر رأيه، إحنا مسافرين"],
+   ["En cas de problème, appelle-moi.", "في حال حصلت مشكلة، اتصل بيا"],
+   ["Dépêche-toi, sinon tu vas rater le train.", "استعجل، وإلا هتفوتك القطر"]
+  ]},
+  { "type": "note", "text": "قاعدة المزاج: `au cas où` بياخد conditionnel (مش subjonctif زي ما كتير بيفتكروا)، و`à condition que` و`pourvu que` و`à moins que` بياخدوا subjonctif. الغلط الأشهر: «au cas où il vienne» — الصح `au cas où il viendrait`." }
+ ],
+ "quiz": [
+  { "q": "«Au cas où il ___, préviens-moi.»", "options": [{ "text": "vienne" }, { "text": "viendrait" }, { "text": "viendra" }, { "text": "venait" }], "answer": 1, "explain": "au cas où + conditionnel: viendrait." },
+  { "q": "«Je viendrai à condition que tu ___ là.»", "options": [{ "text": "es" }, { "text": "sois" }, { "text": "seras" }, { "text": "serais" }], "answer": 1, "explain": "à condition que + subjonctif: sois." },
+  { "q": "«Si j'avais étudié, je ___ médecin aujourd'hui.»", "options": [{ "text": "serais" }, { "text": "aurais été" }, { "text": "étais" }, { "text": "serai" }], "answer": 0, "explain": "شرط ماضٍ ونتيجة حاضرة: conditionnel présent." },
+  { "q": "«___ qu'il fasse beau demain !» — أمنية", "options": [{ "text": "Pourvu" }, { "text": "Au cas où" }, { "text": "Sauf si" }, { "text": "Sinon" }], "answer": 0, "explain": "pourvu que + subjonctif = أمنية/شرط." },
+  { "q": "«À moins qu'il ___ d'avis, nous partons.»", "options": [{ "text": "change" }, { "text": "ne change" }, { "text": "changera" }, { "text": "changerait" }], "answer": 1, "explain": "à moins que + subjonctif، والـ ne زائدة مقبولة: ne change." },
+  { "q": "«Dépêche-toi, ___ tu vas rater le train.»", "options": [{ "text": "sinon" }, { "text": "sauf" }, { "text": "au cas où" }, { "text": "pourvu que" }], "answer": 0, "explain": "sinon = وإلا، وبعدها جملة عادية." }
+ ],
+ "exercises": [
+  { "task": "اختار البديل المناسب لـ si حسب المعنى: au cas où / à condition que / à moins que / sinon.", "hint": "في حال؟ بشرط؟ إلا إذا؟ وإلا؟", "code": "1) ___ il pleuvrait, prends un parapluie. → Au cas où\n2) Je t'accompagne ___ tu conduises. → à condition que\n3) ___ tu te dépêches, tu vas être en retard. → À moins que (مع ne زائدة)\n4) Pars maintenant, ___ tu seras en retard. → sinon", "why": "كل بديل بيحمل درجة يقين مختلفة، والاختيار بيفرق في المعنى مش في الشكل بس." },
+  { "task": "أكمل الجمل بالشرط المختلط الصحيح.", "hint": "شرط ماضٍ + نتيجة حاضرة = plus-que-parfait + conditionnel présent.", "code": "1) Si j'(accepter) ce poste, je (vivre) à Paris aujourd'hui.\n→ Si j'avais accepté ce poste, je vivrais à Paris aujourd'hui.\n2) Si tu (être) plus attentif, tu (ne pas rater) l'examen la semaine dernière.\n→ Si tu étais plus attentif, tu n'aurais pas raté l'examen la semaine dernière.\n3) Si nous (partir) plus tôt, nous (être) déjà arrivés.\n→ Si nous étions partis plus tôt, nous serions déjà arrivés.", "why": "الشرط المختلط بيدّي دقة زمنية أعلى من التركيبة الكلاسيكية، ودي مهارة C1." }
+ ]
+},
+{
  "id": "c1-listen",
  "level": "C1",
  "skill": "listening",
