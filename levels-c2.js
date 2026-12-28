@@ -43,6 +43,167 @@ CURRICULUM.push(
  ]
 },
 {
+ "id": "c2-nominalisation",
+ "level": "C2",
+ "skill": "core",
+ "nav": "الأسلوب الاسمي",
+ "title": "La nominalisation: من الفعل للاسم في الكتابة الرسمية",
+ "subtitle": "procéder à، la mise en œuvre، faire l'objet de — وإمتى تقتل النص",
+ "blocks": [
+  { "type": "p", "text": "الفرنساوي الرسمي بيحب يحوّل الأفعال لأسماء: «on a appliqué la loi» بتبقى «l'application de la loi». ده اسمه nominalisation، وهو أساس الأسلوب الإداري والأكاديمي، ولو زاد بيحوّل النص لكلام مبهم بلا فاعل." },
+  { "type": "h", "text": "التحويل: فعل → اسم" },
+  { "type": "table", "head": ["الفعل", "الاسم", "مثال رسمي"], "rows": [
+   ["appliquer", "l'application", "L'application de la loi est obligatoire."],
+   ["augmenter", "l'augmentation / la hausse", "On constate une augmentation des prix."],
+   ["analyser", "l'analyse", "L'analyse des données a pris deux semaines."],
+   ["mettre en œuvre", "la mise en œuvre", "La mise en œuvre du projet est prévue en mai."],
+   ["décider", "la décision", "La décision a été prise à l'unanimité."],
+   ["améliorer", "l'amélioration", "Une amélioration sensible a été observée."]
+  ]},
+  { "type": "h", "text": "أفعال الحشو الرسمية" },
+  { "type": "ex", "items": [
+   ["procéder à + اسم", "يقوم بـ — Nous procéderons à une vérification."],
+   ["effectuer / réaliser", "ينفّذ — Une enquête a été effectuée."],
+   ["faire l'objet de", "يكون موضوعًا لـ — Le dossier fait l'objet d'un examen."],
+   ["faire état de", "يذكر — Le rapport fait état de difficultés."],
+   ["tenir compte de", "يأخذ في الحسبان — Il faut tenir compte des contraintes."],
+   ["mettre en place", "يستحدث — Un dispositif a été mis en place."]
+  ]},
+  { "type": "h", "text": "نفس الجملة بأسلوبين" },
+  { "type": "table", "head": ["أسلوب اسمي (رسمي)", "أسلوب فعلي (واضح)"], "rows": [
+   ["L'application de la réforme a été décidée par le ministère.", "Le ministère a décidé d'appliquer la réforme."],
+   ["Une vérification des comptes sera effectuée.", "Nous vérifierons les comptes."],
+   ["La mise en œuvre du plan nécessite des moyens.", "Pour appliquer le plan, il faut des moyens."],
+   ["Le rapport fait état d'une baisse des ventes.", "Le rapport indique que les ventes baissent."]
+  ]},
+  { "type": "note", "text": "علامة الخطر: جملة فيها أكتر من اسمين مشتقين من أفعال وفعل واحد بس. والحل إنك ترجع الفعل وتحدد الفاعل. وفي التقارير اللي بتطلب مسؤولية، `des erreurs ont été commises` بتخفي مين غلط، بينما `l'équipe a commis des erreurs` بتقول." }
+ ],
+ "quiz": [
+  { "q": "«On a appliqué la loi» بالأسلوب الاسمي؟", "options": [{ "text": "L'application de la loi a été réalisée." }, { "text": "La loi applique." }, { "text": "On applique la loi." }, { "text": "Loi appliquée on." }], "answer": 0, "explain": "الفعل appliquer بقى الاسم l'application، مع فعل مساعد." },
+  { "q": "«procéder à» معناها؟", "options": [{ "text": "يُصدر" }, { "text": "يقوم بـ / يشرع في" }, { "text": "يرفض" }, { "text": "يؤجل" }], "answer": 1, "explain": "procéder à = يقوم بإجراء ما (رسمي)." },
+  { "q": "«Le dossier fait l'objet d'un examen» معناها؟", "options": [{ "text": "الملف رُفض" }, { "text": "الملف تحت الدراسة" }, { "text": "الملف اتقفل" }, { "text": "الملف ضاع" }], "answer": 1, "explain": "faire l'objet de = يكون موضوعًا لـ، يعني بيتفحص." },
+  { "q": "إمتى الأسلوب الاسمي مشكلة؟", "options": [{ "text": "في التقرير الرسمي" }, { "text": "لما يخفي الفاعل ويصعّب المعنى" }, { "text": "في العقد" }, { "text": "لما يكون قصير" }], "answer": 1, "explain": "الاسمية الزايدة بتشيل المسؤولية وتبهّم النص." },
+  { "q": "أنهي جملة أسلوبها فعلي واضح؟", "options": [{ "text": "Une vérification des comptes sera effectuée." }, { "text": "Nous vérifierons les comptes." }, { "text": "Il sera procédé à une vérification." }, { "text": "La vérification fait l'objet d'une procédure." }], "answer": 1, "explain": "فعل مباشر وفاعل واضح: nous vérifierons." },
+  { "q": "«mettre en œuvre» معناها؟", "options": [{ "text": "ينفّذ / يطبّق" }, { "text": "يؤجل" }, { "text": "يلغي" }, { "text": "يشتري" }], "answer": 0, "explain": "mettre en œuvre = ينفّذ، والاسم la mise en œuvre." }
+ ],
+ "exercises": [
+  { "task": "حوّل الجمل الرسمية دي لأسلوب فعلي واضح.", "hint": "شيل الاسم المشتق، رجّع الفعل، وحدد الفاعل لو معروف.", "code": "1) Une vérification des comptes sera effectuée. → Nous vérifierons les comptes.\n2) La décision a été prise par le comité. → Le comité a pris la décision.\n3) La mise en œuvre du projet est prévue. → Nous prévoyons de mettre en œuvre le projet.\n4) Le rapport fait état d'une baisse des ventes. → Le rapport indique que les ventes baissent.", "why": "التحويل بيرجّع الوضوح والمسؤولية من غير ما يخرّب السجل الرسمي." },
+  { "task": "حوّل الفقرتين دول لأسلوب رسمي مناسب لتقرير.", "hint": "استخدم nominalisation، procéder à، faire l'objet de، mettre en place.", "code": "1) Nous avons vérifié les dossiers et nous avons trouvé des erreurs.\n→ Une vérification des dossiers a été effectuée et des erreurs ont été relevées.\n2) Nous allons appliquer la nouvelle procédure dès janvier.\n→ La mise en œuvre de la nouvelle procédure est prévue dès janvier.", "why": "الأسلوب الرسمي اختيار بين الفعل والاسم حسب الجمهور؛ الاسم مش أحسن دايمًا، هو أنسب في التقارير." }
+ ]
+},
+{
+ "id": "c2-connecteurs",
+ "level": "C2",
+ "skill": "core",
+ "nav": "روابط الخطاب المتقدمة",
+ "title": "Les connecteurs avancés: néanmoins، en revanche، dans la mesure où",
+ "subtitle": "روابط بتبني الحجة، وكل واحد بسجل ومزاج",
+ "blocks": [
+  { "type": "p", "text": "الروابط المتقدمة هي اللي بتحوّل جمل متجاورة لحجة مترابطة. المشكلة مش إنك تعرف الكلمة، هي إنك تختار الرابط اللي بيقول العلاقة الصح: تعارض، نتيجة، إضافة، أو تفسير." },
+  { "type": "h", "text": "التعارض" },
+  { "type": "table", "head": ["الرابط", "السجل", "مثال"], "rows": [
+   ["cependant", "محايد/رسمي", "Le projet est ambitieux ; cependant, il coûte cher."],
+   ["néanmoins", "رسمي", "Les résultats sont bons ; néanmoins, des doutes subsistent."],
+   ["toutefois", "رسمي", "Toutefois, cette solution reste risquée."],
+   ["en revanche", "محايد، مقابلة", "Il est lent ; en revanche, il est très précis."],
+   ["par contre", "محايد/شفهي", "Par contre, je ne suis pas d'accord."]
+  ]},
+  { "type": "h", "text": "النتيجة والسبب" },
+  { "type": "ex", "items": [
+   ["par conséquent", "بالتالي (رسمي)"],
+   ["ainsi", "وهكذا (كتابي)"],
+   ["c'est pourquoi", "ولهذا السبب"],
+   ["étant donné que", "بما أن (سبب معلوم)"],
+   ["du fait que", "من منطلق أن"],
+   ["dans la mesure où", "بقدر ما / من حيث إن"],
+   ["compte tenu de + اسم", "بالنظر إلى"]
+  ]},
+  { "type": "h", "text": "الإضافة والتخصيص" },
+  { "type": "ex", "items": [
+   ["en outre", "زيادة على ذلك (رسمي)"],
+   ["de plus", "كمان (محايد)"],
+   ["par ailleurs", "من ناحية أخرى"],
+   ["notamment", "خصوصًا (تخصيص)"],
+   ["en particulier", "على وجه الخصوص"],
+   ["quant à", "أما بالنسبة لـ"]
+  ]},
+  { "type": "h", "text": "الشرط والغرض والتنازل" },
+  { "type": "table", "head": ["الرابط", "المعنى", "المزاج"], "rows": [
+   ["bien que", "مع إن", "+ subjonctif"],
+   ["quoique", "مع إن (رسمي)", "+ subjonctif"],
+   ["pour que / afin que", "عشان", "+ subjonctif"],
+   ["à condition que", "بشرط أن", "+ subjonctif"],
+   ["dans le but de + مصدر", "بهدف", "+ مصدر"],
+   ["de peur que", "خوفًا من", "+ subjonctif (ne زائدة)"]
+  ]},
+  { "type": "note", "text": "قاعدة عملية: الروابط الظرفية (cependant، néanmoins، par conséquent، en outre) بعدها جملة عادية، والروابط الربطية (bien que، afin que، à condition que) بعدها subjonctif. والغلط الأشهر: «bien que + indicatif» — الصح `bien qu'il soit`." }
+ ],
+ "quiz": [
+  { "q": "«Le projet est ambitieux ; ___, il coûte cher.»", "options": [{ "text": "bien que" }, { "text": "cependant" }, { "text": "afin que" }, { "text": "parce que" }], "answer": 1, "explain": "تعارض بين جملتين: cependant (ظرف)." },
+  { "q": "«___ il soit fatigué, il continue.»", "options": [{ "text": "Bien que" }, { "text": "Cependant" }, { "text": "En revanche" }, { "text": "Par conséquent" }], "answer": 0, "explain": "bien que + subjonctif = مع إن." },
+  { "q": "«Il pleut ; ___, nous sortons.»", "options": [{ "text": "néanmoins" }, { "text": "afin que" }, { "text": "notamment" }, { "text": "du fait que" }], "answer": 0, "explain": "néanmoins = مع ذلك (تعارض رسمي)." },
+  { "q": "«Il est lent ; ___, il est très précis.» — مقابلة", "options": [{ "text": "en revanche" }, { "text": "en outre" }, { "text": "par conséquent" }, { "text": "afin que" }], "answer": 0, "explain": "en revanche = في المقابل." },
+  { "q": "«___ les résultats, nous devons réviser le plan.» — بالنظر إلى", "options": [{ "text": "Compte tenu des" }, { "text": "Bien que les" }, { "text": "Afin que les" }, { "text": "Notamment les" }], "answer": 0, "explain": "compte tenu de + اسم = بالنظر إلى." },
+  { "q": "أنهي جملة فيها غلط في المزاج؟", "options": [{ "text": "Bien qu'il soit tard, il travaille." }, { "text": "Bien qu'il est tard, il travaille." }, { "text": "Afin que nous puissions partir, finissons." }, { "text": "À condition qu'il vienne, nous commencerons." }], "answer": 1, "explain": "bien que + subjonctif: soit، مش est." }
+ ],
+ "exercises": [
+  { "task": "اختار الرابط المناسب: néanmoins / par conséquent / en outre / dans la mesure où / notamment.", "hint": "حدد العلاقة: تعارض، نتيجة، إضافة، تحديد نطاق، ولا تخصيص؟", "code": "1) Le prix a baissé ; ___, les ventes ont augmenté. → par conséquent\n2) Le rapport est incomplet ; ___, il fournit des données utiles. → néanmoins\n3) Le plan prévoit des mesures ; ___, des contrôles réguliers. → en outre\n4) Cette méthode convient ___ elle respecte les délais. → dans la mesure où\n5) Plusieurs pays participent, ___ l'Égypte et le Maroc. → notamment", "why": "الرابط الصح بيخلي القارئ يمشي في الحجة من غير ما يتوقف." },
+  { "task": "أعد كتابة الجمل دي بأسلوب كتابي راقٍ.", "hint": "استبدل لكن/لأن/كمان بالروابط الرسمية.", "code": "1) Le projet est bon, mais il coûte cher.\n→ Le projet est solide ; néanmoins, son coût reste élevé.\n2) Il est parti parce qu'il était fatigué.\n→ Il est parti du fait qu'il était fatigué.\n3) Nous avons aussi besoin de temps.\n→ En outre, nous avons besoin de temps.\n4) Il travaille beaucoup et il progresse.\n→ Il travaille beaucoup ; par conséquent, il progresse.", "why": "نفس المعنى بسجل أعلى؛ ودي المهارة اللي بتفرق في المقال الأكاديمي." }
+ ]
+},
+{
+ "id": "c2-accord",
+ "level": "C2",
+ "skill": "core",
+ "nav": "تطابق participe passé",
+ "title": "تطابق participe passé: القواعد اللي بتفلت",
+ "subtitle": "avoir + مفعول سابق، الأفعال الانعكاسية، وen",
+ "blocks": [
+  { "type": "p", "text": "تطابق الـ participe passé من أكتر النقاط اللي بتفرق بين كتابة متوسطة وكتابة احترافية. القاعدة الأساسية بسيطة، لكن الحالات الاستثنائية — الأفعال الانعكاسية و`en` والمفعول غير المباشر — هي اللي بتوقع الكتير." },
+  { "type": "h", "text": "القواعد الأساسية" },
+  { "type": "table", "head": ["الحالة", "القاعدة", "مثال"], "rows": [
+   ["مع être", "يتطابق مع الفاعل", "Elle est partie. / Ils sont venus."],
+   ["مع avoir", "يتطابق مع المفعول المباشر لو جاي قبله", "Les lettres que j'ai écrites."],
+   ["مع avoir بدون مفعول سابق", "ما بيتطابقش", "J'ai écrit des lettres."],
+   ["الأفعال الانعكاسية", "يتطابق مع الفاعل لو الضمير مفعول مباشر", "Elle s'est lavée. (se = مفعول مباشر)"]
+  ]},
+  { "type": "h", "text": "الأفعال الانعكاسية: الحالة الحرجة" },
+  { "type": "table", "head": ["الجملة", "الضمير", "التطابق"], "rows": [
+   ["Elle s'est lavée.", "مفعول مباشر", "يتطابق: lavée"],
+   ["Elle s'est lavé les mains.", "مفعول غير مباشر (les mains هو المفعول المباشر وجاي بعد)", "ما بيتطابقش: lavé"],
+   ["Ils se sont parlé.", "parler à = غير مباشر", "ما بيتطابقش: parlé"],
+   ["Ils se sont rencontrés.", "rencontrer qqn = مباشر", "يتطابق: rencontrés"],
+   ["Elles se sont écrit des lettres.", "écrire à = غير مباشر", "ما بيتطابقش: écrit"]
+  ]},
+  { "type": "h", "text": "en والضمائر الأخرى" },
+  { "type": "ex", "items": [
+   ["Des livres, j'en ai lu beaucoup.", "مع en ما بيتطابقش: lu (مش lus)"],
+   ["Combien de lettres as-tu écrit ?", "مع combien de ما بيتطابقش عادةً"],
+   ["Je les ai vues hier.", "les = مفعول مباشر سابق → vues"],
+   ["Il nous a vus dans la rue.", "nous = مفعول مباشر → vus"]
+  ]},
+  { "type": "h", "text": "حالات ثابتة" },
+  { "type": "ex", "items": [
+   ["ci-joint / ci-inclus", "ثابت قبل الاسم: Ci-joint les documents. — وممكن يتطابق بعده: Les documents ci-joints."],
+   ["vu / excepté / y compris", "ثابت قبل الاسم: Vu les circonstances. / Excepté les enfants."],
+   ["eu à + مصدر", "ثابت: J'ai eu à faire."]
+  ]},
+  { "type": "note", "text": "اختبار سريع: لو المفعول المباشر جاي قبل الفعل → تطابق. لو بعد الفعل → لا. ولو الفعل بياخد à (parler à، écrire à، téléphoner à) → الضمير غير مباشر → لا تطابق. الاختبار ده بيحل ٩٠٪ من الحالات." }
+ ],
+ "quiz": [
+  { "q": "«Les lettres que j'ai ___ »", "options": [{ "text": "écrit" }, { "text": "écrites" }, { "text": "écrite" }, { "text": "écrits" }], "answer": 1, "explain": "que = مفعول مباشر سابق (lettres مؤنث جمع) → écrites." },
+  { "q": "«Elle s'est ___ les mains.»", "options": [{ "text": "lavée" }, { "text": "lavé" }, { "text": "lavées" }, { "text": "lavés" }], "answer": 1, "explain": "les mains مفعول مباشر جاي بعد → مفيش تطابق." },
+  { "q": "«Ils se sont ___ hier.» (rencontrer)", "options": [{ "text": "rencontré" }, { "text": "rencontrés" }, { "text": "rencontrées" }, { "text": "rencontrer" }], "answer": 1, "explain": "rencontrer qqn مباشر → تطابق مع الجمع المذكر." },
+  { "q": "«Ils se sont ___ au téléphone.» (parler)", "options": [{ "text": "parlés" }, { "text": "parlé" }, { "text": "parlées" }, { "text": "parler" }], "answer": 1, "explain": "parler à = غير مباشر → لا تطابق." },
+  { "q": "«Des livres, j'en ai ___ beaucoup.»", "options": [{ "text": "lus" }, { "text": "lu" }, { "text": "lues" }, { "text": "lue" }], "answer": 1, "explain": "مع en ما بيتطابقش: lu." },
+  { "q": "«___ les documents» في أول الجملة", "options": [{ "text": "Ci-joint" }, { "text": "Ci-joints" }, { "text": "Ci-jointe" }, { "text": "Ci-jointees" }], "answer": 0, "explain": "ci-joint ثابت قبل الاسم؛ وبيتطابق لو جاء بعده." }
+ ],
+ "exercises": [
+  { "task": "صحّح التطابق في الجمل دي.", "hint": "دوّر على المفعول المباشر: قبله ولا بعده؟ والضمير مباشر ولا غير مباشر؟", "code": "1) Les photos que j'ai pris sont belles. → Les photos que j'ai prises sont belles.\n2) Elle s'est lavé les cheveux. → ✓ (صح: المفعول المباشر بعد الفعل)\n3) Ils se sont téléphoné hier. → ✓ (صح: téléphoner à)\n4) Les fleurs, je les ai acheté hier. → Les fleurs, je les ai achetées hier.\n5) Des erreurs, il en a fait beaucoup. → ✓ (صح: مع en لا تطابق)", "why": "التطابق مش ذوق، هو قاعدة قابلة للاختبار: مكان المفعول ونوعه." },
+  { "task": "اكتب أربع جمل: واحدة بتطابق مع الفاعل (être)، وواحدة مع مفعول سابق، وواحدة انعكاسية بتطابق، وواحدة انعكاسية من غير تطابق.", "hint": "استخدم être، avoir + que، se laver، وse parler.", "code": "1) Elle est partie tôt. (être → تطابق مع الفاعل)\n2) Les livres que j'ai lus étaient passionnants. (avoir + مفعول سابق)\n3) Elles se sont regardées dans le miroir. (انعكاسي مباشر → تطابق)\n4) Ils se sont écrit pendant des années. (écrire à → لا تطابق)", "why": "الأربع حالات دي هي اللي بتغطي أغلب أخطاء التطابق في الامتحانات." }
+ ]
+},
+{
  "id": "c2-listen",
  "level": "C2",
  "skill": "listening",
