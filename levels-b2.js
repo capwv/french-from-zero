@@ -48,6 +48,151 @@ CURRICULUM.push(
  ]
 },
 {
+ "id": "b2-conditionnel",
+ "level": "B2",
+ "skill": "core",
+ "nav": "conditionnel والجمل الشرطية",
+ "title": "Conditionnel والجمل الشرطية: si j'avais، je ferais",
+ "subtitle": "الطلب المؤدب، الافتراض، والندم",
+ "blocks": [
+  { "type": "p", "text": "الـ conditionnel هو «كنت هعمل». وبيشتغل مع si في تلات تركيبات، كل واحدة بزمن مختلف في شق si وفي النتيجة. الفرق بينهم هو الفرق بين «لو يحصل» و«لو حصل» و«لو كان حصل»." },
+  { "type": "h", "text": "التكوين" },
+  { "type": "list", "items": [
+   "من جذر المستقبل + نهايات الـ imparfait: je parlerais, tu parlerais, il parlerait, nous parlerions, vous parleriez, ils parleraient",
+   "جذور شاذة: être → ser-، avoir → aur-، aller → ir-، faire → fer-، pouvoir → pourr-، vouloir → voudr-، savoir → saur-، venir → viendr-، voir → verr-، devoir → devr-",
+   "conditionnel passé = conditionnel de avoir/être + participe passé: j'aurais parlé، je serais parti(e)"
+  ]},
+  { "type": "h", "text": "الجمل الشرطية التلاتة" },
+  { "type": "table", "head": ["النوع", "التركيبة", "مثال"], "rows": [
+   ["الأول (واقعي)", "si + présent → présent / futur / impératif", "Si tu viens, nous mangerons ensemble."],
+   ["التاني (غير واقعي الآن)", "si + imparfait → conditionnel présent", "Si j'avais le temps, je voyagerais."],
+   ["التالت (مستحيل في الماضي)", "si + plus-que-parfait → conditionnel passé", "Si j'avais su, je serais venu."]
+  ]},
+  { "type": "h", "text": "الطلب المؤدب" },
+  { "type": "ex", "items": [
+   ["Je voudrais un café, s'il vous plaît.", "كنت عايز قهوة لو سمحت"],
+   ["Pourriez-vous m'aider ?", "ممكن تساعدني؟"],
+   ["J'aimerais vous poser une question.", "كنت أحب أسأل حضرتك سؤال"],
+   ["Il serait préférable de partir tôt.", "الأفضل نمشي بدري"],
+   ["Tu devrais te reposer.", "المفروض ترتاح"]
+  ]},
+  { "type": "h", "text": "الندم والفرص الضائعة" },
+  { "type": "ex", "items": [
+   ["J'aurais dû étudier plus.", "كان المفروض أذاكر أكتر"],
+   ["Nous aurions pu gagner.", "كان ممكن نكسب"],
+   ["Elle serait venue si elle avait su.", "كانت هتيجي لو كانت عرفت"],
+   ["Il aurait fallu réserver.", "كان لازم نحجز"]
+  ]},
+  { "type": "note", "text": "غلطتين شائعتين: «Si j'aurais le temps» غلط — بعد si ممنوع conditionnel؛ الصح `Si j'avais le temps, je voyagerais`. وتانية: خلط التركيبات: si + imparfait لازم يقابله conditionnel présent، مش passé." }
+ ],
+ "quiz": [
+  { "q": "«Si j'avais le temps, je ___ (voyager).»", "options": [{ "text": "voyagerai" }, { "text": "voyagerais" }, { "text": "aurais voyagé" }, { "text": "voyageais" }], "answer": 1, "explain": "si + imparfait → conditionnel présent." },
+  { "q": "«Si j'avais su, je ___ (venir).»", "options": [{ "text": "viendrais" }, { "text": "serais venu" }, { "text": "venais" }, { "text": "suis venu" }], "answer": 1, "explain": "si + plus-que-parfait → conditionnel passé." },
+  { "q": "أنهي جملة غلط؟", "options": [{ "text": "Si j'avais de l'argent, j'achèterais une voiture." }, { "text": "Si j'aurais de l'argent, j'achèterais une voiture." }, { "text": "Si tu viens, je serai content." }, { "text": "Si j'avais su, je serais venu." }], "answer": 1, "explain": "بعد si ممنوع conditionnel: Si j'avais de l'argent." },
+  { "q": "«Pourriez-vous m'aider ?» أسلوبها إيه؟", "options": [{ "text": "أمر" }, { "text": "طلب مؤدب" }, { "text": "سؤال عن القدرة في الماضي" }, { "text": "افتراض" }], "answer": 1, "explain": "conditionnel في السؤال = طلب مؤدب." },
+  { "q": "«J'aurais dû étudier» معناها؟", "options": [{ "text": "لازم أذاكر" }, { "text": "كان المفروض أذاكر (ولم أذاكر)" }, { "text": "سأذاكر" }, { "text": "كنت أذاكر" }], "answer": 1, "explain": "aurait dû = كان المفروض، مع ندم على ما لم يحدث." },
+  { "q": "«Il serait préférable de partir tôt» معناها؟", "options": [{ "text": "سيكون أفضل" }, { "text": "الأفضل (اقتراح مهذب)" }, { "text": "كان الأفضل" }, { "text": "لازم نمشي" }], "answer": 1, "explain": "conditionnel للاقتراح المهذب في الحاضر." }
+ ],
+ "exercises": [
+  { "task": "أكمل الجمل الشرطية بالزمن الصح.", "hint": "حدد نوع الشرط من زمن si: présent، imparfait، ولا plus-que-parfait.", "code": "1) Si tu (venir), nous (manger) ensemble. → Si tu viens, nous mangerons ensemble.\n2) Si j'(avoir) plus de temps, je (lire) davantage. → Si j'avais plus de temps, je lirais davantage.\n3) Si elle (savoir), elle (ne pas dire) cela. → Si elle avait su, elle n'aurait pas dit cela.\n4) Si nous (partir) maintenant, nous (arriver) avant la nuit. → Si nous partons maintenant, nous arriverons avant la nuit.", "why": "كل نوع شرط له زمنين مرتبطين؛ كسر الارتباط بيكسر الجملة." },
+  { "task": "حوّل الجمل دي لصيغة مهذبة أو للندم حسب المطلوب.", "hint": "الطلب المؤدب = conditionnel؛ الندم = aurait dû / aurait pu.", "code": "1) Je veux un café. → Je voudrais un café.\n2) Pouvez-vous m'aider ? → Pourriez-vous m'aider ?\n3) Je devais étudier plus. → J'aurais dû étudier plus.\n4) Nous pouvions gagner. → Nous aurions pu gagner.", "why": "الـ conditionnel بيحوّل الطلب لأدب والملاحظة لندم، من غير ما تغيّر المعلومة." }
+ ]
+},
+{
+ "id": "b2-voix",
+ "level": "B2",
+ "skill": "core",
+ "nav": "المبني للمجهول وبدائله",
+ "title": "المبني للمجهول: être + participe وبدائله",
+ "subtitle": "la maison a été construite، on a construit، il s'est fait voler",
+ "blocks": [
+  { "type": "p", "text": "الفرنساوي عنده مبني للمجهول حقيقي، لكنه بيستخدمه أقل من الإنجليزي، وبدايله أكتر شيوعًا في الكلام: on، والضمائر الانعكاسية، وse faire + مصدر. الفرق بينهم في السجل مش في المعنى." },
+  { "type": "h", "text": "المجهول بـ être" },
+  { "type": "list", "items": [
+   "être + participe passé + par + الفاعل: La maison a été construite en 1990.",
+   "الـ participe بيتطابق مع الفاعل النحوي: Les livres ont été écrits par Hugo. (écrits جمع مذكر)",
+   "الأزمنة بتتغير على être: est construit / a été construit / était construit / sera construit / serait construit",
+   "مع الأفعال اللي بتاخد de مش par: Le roman est aimé de tous. (نادرة، أدبية)"
+  ]},
+  { "type": "h", "text": "البدائل الشائعة" },
+  { "type": "table", "head": ["البديل", "المعنى", "مثال"], "rows": [
+   ["on + فعل", "مبني للمجهول في الكلام", "On a construit la maison en 1990."],
+   ["الفعل الانعكاسي", "مجهول طبيعي", "Ce livre se vend très bien. = الكتاب ده بيتباع كويس"],
+   ["se faire + مصدر", "حاجة حصلت للفاعل", "Il s'est fait voler son vélo. = اتسرقت عجلته"],
+   ["avoir + مفعول + participe", "وصف حالة", "J'ai la voiture réparée. = عندي العربية متصلحة"]
+  ]},
+  { "type": "h", "text": "حالة ولا حدث؟" },
+  { "type": "table", "head": ["الجملة", "المعنى", "النوع"], "rows": [
+   ["La porte a été fermée par le gardien.", "الباب اتقفل بواسطة الحارس", "حدث (مجهول)"],
+   ["La porte est fermée.", "الباب مقفول", "حالة (وصف)"],
+   ["La porte se ferme automatiquement.", "الباب بيتقفل أوتوماتيك", "مجهول انعكاسي (عادة)"]
+  ]},
+  { "type": "note", "text": "في الكتابة الرسمية المجهول بـ être مقبول، لكن في الكلام on أفضل. وخد بالك: `Il a été volé` معناها «هو اتسرق»، بينما `Il s'est fait voler` معناها «حاجة بتاعته اتسرقت» — والفرق مهم." }
+ ],
+ "quiz": [
+  { "q": "«La maison ___ en 1990.» (مجهول، ماضي)", "options": [{ "text": "est construite" }, { "text": "a été construite" }, { "text": "se construit" }, { "text": "construisait" }], "answer": 1, "explain": "حدث ماضٍ في المجهول: a été + participe." },
+  { "q": "«Les livres ont été ___ par Hugo.»", "options": [{ "text": "écrit" }, { "text": "écrits" }, { "text": "écrites" }, { "text": "écrire" }], "answer": 1, "explain": "التطابق مع الفاعل الجمع المذكر: écrits." },
+  { "q": "«___ a construit la maison en 1990.» — بديل في الكلام", "options": [{ "text": "On" }, { "text": "Il" }, { "text": "Ce" }, { "text": "Qui" }], "answer": 0, "explain": "on + فعل = المبني للمجهول الشائع في الكلام." },
+  { "q": "«Il s'est fait voler son vélo» معناها؟", "options": [{ "text": "هو سرق عجلة" }, { "text": "عجلته اتسرقت" }, { "text": "باع عجلته" }, { "text": "أصلح عجلته" }], "answer": 1, "explain": "se faire + مصدر = حاجة حصلت له (اتسرق منه)." },
+  { "q": "«Ce livre se vend très bien» معناها؟", "options": [{ "text": "الكتاب بيبيع حاجة" }, { "text": "الكتاب بيتباع كويس" }, { "text": "الكتاب للبيع" }, { "text": "هو بيشتري كتاب" }], "answer": 1, "explain": "الفعل الانعكاسي بيعمل مجهول عام: يتباع." },
+  { "q": "«La porte est fermée» معناها؟", "options": [{ "text": "الباب اتقفل امبارح" }, { "text": "الباب مقفول (حالة)" }, { "text": "الباب هيتقفل" }, { "text": "الباب بيتقفل كل يوم" }], "answer": 1, "explain": "être + participe من غير حدث = حالة. الحدث: a été fermée." }
+ ],
+ "exercises": [
+  { "task": "حوّل الجمل دي للمجهول بـ être مع مراعاة التطابق.", "hint": "être في الزمن المناسب + participe متطابق + par للفاعل.", "code": "1) Hugo a écrit Les Misérables. → Les Misérables ont été écrits par Hugo.\n2) La mairie a construit deux écoles. → Deux écoles ont été construites par la mairie.\n3) Le chef prépare le repas. → Le repas est préparé par le chef.\n4) On a pris la décision hier. → La décision a été prise hier.", "why": "التطابق مع الفاعل النحوي هو نقطة الخطأ الأولى في المجهول." },
+  { "task": "حوّل الجمل دي من المجهول لأسلوب طبيعي في الكلام.", "hint": "استخدم on أو الفعل الانعكاسي أو se faire.", "code": "1) Le pont a été construit en 2005. → On a construit le pont en 2005.\n2) Ces gâteaux sont vendus partout. → Ces gâteaux se vendent partout.\n3) Elle a été volée dans le métro. (حاجة بتاعتها) → Elle s'est fait voler dans le métro.\n4) La réunion a été annulée. → On a annulé la réunion.", "why": "الإسباني والفرنساوي بيفضلوا الأساليب دي في الكلام؛ المجهول بـ être بيفضل للكتابة الرسمية." }
+ ]
+},
+{
+ "id": "b2-gerondif",
+ "level": "B2",
+ "skill": "core",
+ "nav": "gérondif: en + -ant",
+ "title": "Le gérondif: en marchant، en faisant",
+ "subtitle": "التزامن، الطريقة، والشرط — والفرق عن participe présent",
+ "blocks": [
+  { "type": "p", "text": "الـ gérondif (en + participe présent) بيختصر جملة كاملة: بدل «وهو بيمشي، سمع حاجة» تقول «Il a entendu quelque chose en marchant». وبيستخدم كتير في الفرنساوي المكتوب والمنطوق، وأساسي في C1/B2." },
+  { "type": "h", "text": "التكوين" },
+  { "type": "list", "items": [
+   "من صيغة nous في المضارع، نشيل -ons ونضيف -ant: parlons → parlant، finissons → finissant، faisons → faisant",
+   "شواذ: être → étant، avoir → ayant، savoir → sachant، aller → allant",
+   "مع en: en parlant، en finissant، en faisant، en étant، en ayant",
+   "الصيغة المركبة: en ayant parlé، en étant parti(e)"
+  ]},
+  { "type": "h", "text": "الاستخدامات الأربعة" },
+  { "type": "table", "head": ["الوظيفة", "المعنى", "مثال"], "rows": [
+   ["التزامن", "في نفس الوقت", "Il écoute de la musique en travaillant."],
+   ["الطريقة", "بأي وسيلة", "Elle a répondu en souriant."],
+   ["الشرط", "لو حصل كذا", "En travaillant, tu réussiras."],
+   ["السبب", "لأنه", "En cherchant bien, on trouve toujours."]
+  ]},
+  { "type": "h", "text": "tout en: تزامن مع تعارض" },
+  { "type": "ex", "items": [
+   ["Il travaille tout en écoutant la radio.", "بيشتغل وفي نفس الوقت بيسمع الراديو"],
+   ["Tout en étant fatigué, il a continué.", "مع إنه كان تعبان، كمل"],
+   ["Elle parle tout en marchant.", "بتتكلم وهي ماشية"]
+  ]},
+  { "type": "h", "text": "الفرق عن participe présent" },
+  { "type": "table", "head": ["الصيغة", "الاستخدام", "مثال"], "rows": [
+   ["gérondif (en + -ant)", "تزامن/طريقة، والفاعل واحد", "En arrivant, il a vu le panneau."],
+   ["participe présent (-ant)", "سبب أو وصف، أسلوب أدبي/رسمي", "Arrivant en retard, il a manqué le train."],
+   ["participe composé", "حدث سابق للجملة الرئيسية", "Ayant fini, il est parti."]
+  ]},
+  { "type": "note", "text": "شرط أساسي: الفاعل لازم يكون واحد. «En arrivant à la gare, le train était parti» غلط — القطر مش هو اللي وصل. الصح: `Quand je suis arrivé à la gare, le train était déjà parti`. الغلطة دي اسمها participe détaché وبتظهر في الكتابة المتقدمة." }
+ ],
+ "quiz": [
+  { "q": "الـ gérondif لـ `finir` (nous finissons)؟", "options": [{ "text": "finant" }, { "text": "finissant" }, { "text": "finiant" }, { "text": "finis" }], "answer": 1, "explain": "من finissons → finissant." },
+  { "q": "«Il écoute de la musique ___ travaillant.»", "options": [{ "text": "à" }, { "text": "en" }, { "text": "de" }, { "text": "par" }], "answer": 1, "explain": "gérondif دايمًا بـ en." },
+  { "q": "«Elle a répondu ___ souriant» — وظيفة الـ gérondif هنا؟", "options": [{ "text": "التزامن/الطريقة" }, { "text": "السبب" }, { "text": "المستقبل" }, { "text": "النفي" }], "answer": 0, "explain": "بترد وهي مبتسمة: تزامن وطريقة في نفس الوقت." },
+  { "q": "«___ travaillant, tu réussiras» — الوظيفة؟", "options": [{ "text": "شرط" }, { "text": "تزامن" }, { "text": "سبب ماضٍ" }, { "text": "وصف" }], "answer": 0, "explain": "en travaillant = لو اشتغلت (شرط)." },
+  { "q": "«Tout en étant fatigué, il a continué» معناها؟", "options": [{ "text": "لأنه تعبان كمل" }, { "text": "مع إنه تعبان، كمل" }, { "text": "بعد ما رتاح كمل" }, { "text": "قبل ما يتعب كمل" }], "answer": 1, "explain": "tout en + gérondif = تزامن مع تعارض/تنازل." },
+  { "q": "أنهي جملة فيها غلط؟", "options": [{ "text": "En arrivant, il a vu le panneau." }, { "text": "En arrivant à la gare, le train était parti." }, { "text": "Il a répondu en souriant." }, { "text": "Ayant fini, il est parti." }], "answer": 1, "explain": "الفاعل مختلف: اللي وصل هو الشخص مش القطر. لازم جملة كاملة: Quand je suis arrivé…" }
+ ],
+ "exercises": [
+  { "task": "حوّل الجمل دي لاستخدام gérondif.", "hint": "en + participe présent، والفاعل لازم يكون واحد.", "code": "1) Il mange et il regarde la télé. → Il mange en regardant la télé.\n2) Elle a appris le français et elle écoutait la radio. → Elle a appris le français en écoutant la radio.\n3) Si tu pratiques, tu progresseras. → En pratiquant, tu progresseras.\n4) Il est parti après avoir fini. → Ayant fini, il est parti. / Après avoir fini, il est parti.", "why": "الـ gérondif بيختصر جملة كاملة ويحافظ على نفس الفاعل." },
+  { "task": "صحّح الجمل دي لو فيها participe détaché (فاعل مختلف).", "hint": "لو الفاعل مختلف، حوّلها لجملة كاملة بـ quand/comme/parce que.", "code": "1) En sortant de la maison, il pleuvait. → Quand je suis sorti, il pleuvait.\n2) En arrivant à l'école, la cloche a sonné. → Quand je suis arrivé à l'école, la cloche a sonné.\n3) Ayant terminé le rapport, le patron l'a lu. → Après que j'ai terminé le rapport, le patron l'a lu.\n4) En ouvrant la porte, la lumière était allumée. → Quand j'ai ouvert la porte, la lumière était allumée.", "why": "القاعدة: الـ gérondif فاعله هو فاعل الجملة الرئيسية، وأي اختلاف بيكسر الجملة." }
+ ]
+},
+{
  "id": "b2-listen",
  "level": "B2",
  "skill": "listening",
